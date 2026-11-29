@@ -1,0 +1,28 @@
+{
+    "name": "D-Dev.WeaponSystem",
+    "rootNamespace": "",
+    "references": [
+        "D-Dev.AnimatorView",
+        "D-Dev.AnimatorView.Extensions",
+        "D-Dev.DamageableSystem",
+        "D-Dev.DamageableSystem.Extensions",
+        "D-Dev.RuntimeEntityVariablesContainer",
+        "D-Dev.ScriptableVariables",
+        "D-Dev.EntityInfo",
+        "D-Dev.EntityVariable",
+        "D-Dev.AddressablesAssetLoadSystem",
+        "D-Dev.PolymorphicValueSystem",
+        "UniTask",
+        "Unity.Addressables",
+        "Unity.ResourceManager"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

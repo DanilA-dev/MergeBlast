@@ -1,0 +1,27 @@
+{
+    "name": "D-Dev.Character.Combat",
+    "rootNamespace": "",
+    "references": [
+        "D-Dev.Character",
+        "D-Dev.StateMachine",
+        "D-Dev.StateMachineBehaviour",
+        "D-Dev.MovementHandler",
+        "D-Dev.Utility",
+        "D-Dev.Base",
+        "D-Dev.PolymorphicValueSystem",
+        "D-Dev.ScriptableVariables",
+        "D-Dev.PositionRotationSettings",
+        "D-Dev.WeaponSystem",
+        "D-Dev.AnimatorView",
+        "D-Dev.AnimatorView.Extensions"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

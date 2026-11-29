@@ -1,0 +1,20 @@
+{
+    "name": "D-Dev.LeaderboardService.UI",
+    "rootNamespace": "",
+    "references": [
+        "GUID:33667b5aceab4c75ba86f2160ec08f03",
+        "GUID:a947a454b8df3474d81c9577867188ff",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

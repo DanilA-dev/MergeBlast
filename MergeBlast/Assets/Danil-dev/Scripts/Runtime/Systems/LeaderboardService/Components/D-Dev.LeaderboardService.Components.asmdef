@@ -1,0 +1,18 @@
+{
+    "name": "D-Dev.LeaderboardService.Components",
+    "rootNamespace": "",
+    "references": [
+        "GUID:33667b5aceab4c75ba86f2160ec08f03",
+        "GUID:a947a454b8df3474d81c9577867188ff",
+        "GUID:ba7d088f93a8e1649b9edc0955fab802"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

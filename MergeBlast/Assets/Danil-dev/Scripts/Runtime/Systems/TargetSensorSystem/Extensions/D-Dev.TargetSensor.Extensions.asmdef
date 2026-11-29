@@ -1,0 +1,23 @@
+{
+    "name": "D-Dev.TargetSensor.Extensions",
+    "rootNamespace": "",
+    "references": [
+        "D-Dev.TargetSensor",
+        "D-Dev.UpdateManager",
+        "D-Dev.ColliderEvents",
+        "D-Dev.ColliderChecker",
+        "D-Dev.DamageableSystem",
+        "D-Dev.PolymorphicValueSystem",
+        "D-Dev.Raycaster",
+        "D-Dev.PositionRotationSettings"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

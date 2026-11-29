@@ -1,0 +1,17 @@
+{
+    "name": "D-Dev.TimerSystem",
+    "rootNamespace": "",
+    "references": [
+        "GUID:afd511e9df38c4a4a9b7414410d3bc6a",
+        "GUID:d789ad2b695405b409ea35b65e2bfca9"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

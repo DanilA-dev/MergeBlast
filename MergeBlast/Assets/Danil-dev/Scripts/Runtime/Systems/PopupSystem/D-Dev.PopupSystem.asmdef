@@ -1,0 +1,26 @@
+{
+    "name": "D-Dev.PopupSystem",
+    "rootNamespace": "",
+    "references": [
+        "D-Dev.EntitySpawner",
+        "D-Dev.EntityInfo",
+        "D-Dev.EntityInfo.Extensions",
+        "D-Dev.PolymorphicValueSystem",
+        "D-Dev.TweenAnimations",
+        "D-Dev.ScriptableVariables",
+        "D-Dev.Extensions",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "UniTask",
+        "D-Dev.PositionRotationSettings"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

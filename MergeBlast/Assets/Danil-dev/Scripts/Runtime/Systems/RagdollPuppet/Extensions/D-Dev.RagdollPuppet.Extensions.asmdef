@@ -1,0 +1,17 @@
+{
+    "name": "D-Dev.RagdollPuppet.Extensions",
+    "rootNamespace": "",
+    "references": [
+        "GUID:15dcdee08d9535c418b2a73703e123b5",
+        "GUID:6198492fcc5b62748893cb317967c90f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
