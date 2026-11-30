@@ -8,7 +8,7 @@ namespace D_Dev.Scripts.DamageableSystem.Types
     {
         #region Fields
 
-        [SerializeField] private PolymorphicValue<float> _maxHealth;
+        [SerializeReference] private PolymorphicValue<float> _maxHealth = new FloatConstantValue();
 
         #endregion
 

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82e74d80d33248ad9b3c00ab2a51d7a7, type: 3}
+  m_Name: Player_EntityInfo
+  m_EditorClassIdentifier: D-Dev.EntityInfo::D_Dev.Entity.EntityInfo
+  _id: 805ef254-ef50-421f-9202-35c328737f7a
+  _entityPrefab:
+    _makeAddressable: 0
+    _asset: {fileID: 7661986587174324072, guid: 33bcdb97f3ccf304b918a69df11cd937, type: 3}
+    _assetReference:
+      m_AssetGUID: 
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  _variables:
+  - rid: 7258582819095970237
+  references:
+    version: 2
+    RefIds:
+    - rid: 7258582819095970237
+      type: {class: FloatEntityVariable, ns: D_Dev.EntityVariable.Types, asm: D-Dev.EntityVariable}
+      data:
+        _variableID: {fileID: 11400000, guid: 44135e0d08de15d4c8370e4ac17715b7, type: 2}
+        _value:
+          rid: 7258582819095970238
+    - rid: 7258582819095970238
+      type: {class: FloatScriptableVariableValue, ns: D_Dev.PolymorphicValueSystem, asm: D-Dev.PolymorphicValueSystem}
+      data:
+        _variable: {fileID: 11400000, guid: 9ee96c0aa283e6a4197f6620b4a60819, type: 2}

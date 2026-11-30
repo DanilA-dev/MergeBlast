@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0ff5c3bd1b34e75a3229d821010b55c, type: 3}
+  m_Name: CoinsPool
+  m_EditorClassIdentifier: D-Dev.EntitySpawner::D_Dev.EntityPool.GameObjectGlobalPoolList
+  _poolConfigs:
+  - EntityData: {fileID: 11400000, guid: 89fb438b7b610324a8ac5fb39e7f1456, type: 2}
+    MaxSize: 96
+    DefaultCapacity: 24
+    Prewarm: 1
+    PrewarmAmount: 24
+  - EntityData: {fileID: 11400000, guid: 52a1e02d81bea1f49b63400c75d1d8cc, type: 2}
+    MaxSize: 30
+    DefaultCapacity: 10
+    Prewarm: 1
+    PrewarmAmount: 10

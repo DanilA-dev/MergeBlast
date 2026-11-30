@@ -1,0 +1,302 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7321034302127749731
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3486920579116683845}
+  - component: {fileID: 7440180383387414282}
+  - component: {fileID: 29537843830695729}
+  - component: {fileID: 5868621601493018587}
+  - component: {fileID: 1263252501622556763}
+  - component: {fileID: 5852623469113214410}
+  - component: {fileID: 5654714623405967801}
+  - component: {fileID: 3261452217022680628}
+  - component: {fileID: 7035546496574914575}
+  m_Layer: 0
+  m_Name: WorldCoin_Prefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3486920579116683845
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.5833333, y: 0.5833333, z: 0.5833333}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &7440180383387414282
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 2211318171991514223, guid: 0e85fc0e01ae4ef7b09137b0f0f11ef2, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.90006423, y: 0.96000004}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!54 &29537843830695729
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  serializedVersion: 5
+  m_Mass: 0.08
+  m_LinearDamping: 0.8
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 1
+  m_Constraints: 120
+  m_CollisionDetection: 2
+--- !u!135 &5868621601493018587
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  m_Material: {fileID: 13400000, guid: 417c3e7034fed8843af2f55762272495, type: 2}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.4512
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1263252501622556763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08f3b09f67e24624950b1af7939f13cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: D-Dev.EntitySpawner::D_Dev.EntityPool.PoolableObject
+  OnEntityGet:
+    m_PersistentCalls:
+      m_Calls: []
+  OnEntityRelease:
+    m_PersistentCalls:
+      m_Calls: []
+  OnEntityDestroy:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &5852623469113214410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f44397fa10aa4b9c8f95cb2f3454640b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: D-Dev.CurrencySystem::D_Dev.CurrencySystem.CurrencyInfoSetter
+  _currencyInfo:
+    rid: 7258582819095970686
+  _amount:
+    rid: 7258582819095970684
+  _setOnEnable: 0
+  _startCurrencySetAction: 0
+  _useFlyingAnimation: 0
+  _flyingAnimationEventName:
+    rid: 7258582819095970685
+  _from:
+    rid: -2
+  _to:
+    rid: -2
+  OnDepositSuccess:
+    m_PersistentCalls:
+      m_Calls: []
+  OnDepositFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  OnWithdrawSuccess:
+    m_PersistentCalls:
+      m_Calls: []
+  OnWithdrawFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSetSuccess:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSetFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 7258582819095970684
+      type: {class: IntConstantValue, ns: D_Dev.PolymorphicValueSystem, asm: D-Dev.PolymorphicValueSystem}
+      data:
+        _value: 0
+    - rid: 7258582819095970685
+      type: {class: StringConstantValue, ns: D_Dev.PolymorphicValueSystem, asm: D-Dev.PolymorphicValueSystem}
+      data:
+        _value: 
+    - rid: 7258582819095970686
+      type: {class: CurrencyInfoConstantValue, ns: D_Dev.CurrencySystem.Extensions, asm: D-Dev.CurrencySystem.CurrencyInfoValue}
+      data:
+        _value: {fileID: 11400000, guid: 944c5be26e34d654b84cf155cc5adb16, type: 2}
+--- !u!114 &5654714623405967801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27972863e8d71e548b5097917353fe1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MergeBlast.Currency.WorldCoin
+  _lifetime: 18
+  _releaseAfterPickup: 0.8
+  _spread: 2.8
+  _flightInvoker: {fileID: 3261452217022680628}
+  _flightTarget: {fileID: 11400000, guid: c97239c0dde92a44f8e6eec287433b9a, type: 2}
+--- !u!114 &3261452217022680628
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1033b3dfe484d87b8a19bfa9fa84b4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: D-Dev.TweenAnimations.Extensions::D_Dev.CurrencySystem.Extensions.EntityFlyingAnimationInvoker
+  _eventName:
+    rid: 7258582819095970736
+  _from:
+    rid: 7258582819095970737
+  _to:
+    rid: 7258582819095970738
+  _amount:
+    rid: 7258582819095970739
+  references:
+    version: 2
+    RefIds:
+    - rid: 7258582819095970736
+      type: {class: StringScriptableVariableValue, ns: D_Dev.PolymorphicValueSystem, asm: D-Dev.PolymorphicValueSystem}
+      data:
+        _variable: {fileID: 11400000, guid: fb263ce5a83a3e641b859005a1b518e6, type: 2}
+    - rid: 7258582819095970737
+      type: {class: TransformConstantValue, ns: D_Dev.PolymorphicValueSystem, asm: D-Dev.PolymorphicValueSystem}
+      data:
+        _value: {fileID: 3486920579116683845}
+    - rid: 7258582819095970738
+      type: {class: TransformScriptableVariableValue, ns: D_Dev.PolymorphicValueSystem, asm: D-Dev.PolymorphicValueSystem}
+      data:
+        _variable: {fileID: 11400000, guid: c97239c0dde92a44f8e6eec287433b9a, type: 2}
+    - rid: 7258582819095970739
+      type: {class: IntConstantValue, ns: D_Dev.PolymorphicValueSystem, asm: D-Dev.PolymorphicValueSystem}
+      data:
+        _value: 1
+--- !u!114 &7035546496574914575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7321034302127749731}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4b81b234a853e14ea7a501393f74a59, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: D-Dev.Utility::D_Dev.Utility.RigidbodyPush
+  _rigidbody: {fileID: 29537843830695729}
+  _forceMode: 0
+  _strength: 20
+  _forceDirection: {x: 0, y: -1, z: 0}
+  _addForceOnStart: 1

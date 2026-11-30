@@ -13,4 +13,7 @@ MonoBehaviour:
   m_Name: MenuInfosContainer
   m_EditorClassIdentifier: 
   _projectMenus:
+  - {fileID: 11400000, guid: a13eb22ad67ba964694d4ced47755974, type: 2}
+  - {fileID: 11400000, guid: 9ef02ed2a4387f44d9b8cf9705566bc3, type: 2}
   - {fileID: 11400000, guid: d6a191f3423e7ad44abdd1ba9aee2402, type: 2}
+  - {fileID: 11400000, guid: bef43f1fc72f6b14b83ec36ffef7d8bb, type: 2}
